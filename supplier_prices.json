@@ -1,0 +1,22 @@
+[
+    {
+        "Material_Name": "Ti-6Al-4V",
+        "Supplier": "Supplier-A",
+        "Cost_Per_Kg": 120.5
+    },
+    {
+        "Material_Name": "Ti-6Al-4V",
+        "Supplier": "Supplier-B",
+        "Cost_Per_Kg": 118.75
+    },
+    {
+        "Material_Name": "Aluminum 7075-T6",
+        "Supplier": "Supplier-A",
+        "Cost_Per_Kg": 45.2
+    },
+    {
+        "Material_Name": "Aluminum 7075-T6",
+        "Supplier": "Supplier-C",
+        "Cost_Per_Kg": 44.9
+    }
+]
